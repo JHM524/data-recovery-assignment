@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+results_*/
+verification_*/
