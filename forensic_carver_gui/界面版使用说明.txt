@@ -1,0 +1,11 @@
+界面版运行方法
+
+将carver_gui.py与forensic_carver.py放在同一目录。
+运行 python carver_gui.py，或在PyCharm直接运行carver_gui.py。
+选择镜像、输出父目录与模式，点击开始恢复。每次自动创建独立结果目录。
+点击文件列表查看PNG预览、SHA-256与来源区间，点击打开结果目录查看导出文件。
+核心算法仍支持块对齐、至多双区段及原验证器支持的PNG范围。
+候选预算耗尽会显示警告，已有结果仍可查看。搜索过程中请等待完成后关闭界面。
+标准Windows Python通常自带Tkinter，可运行python -m tkinter检查。
+图形界面依赖Tk 8.6+的PNG预览支持。
+源码已通过语法检查，算法使用原有核心；本次未进行桌面点击实测。
